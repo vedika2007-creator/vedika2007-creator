@@ -1,82 +1,97 @@
 
-<!-- ===================================================== -->
-<!--                 VEDIKA'S GITHUB PROFILE                -->
-<!-- ===================================================== -->
+<!-- =====================================================
+     VEDIKA BOMBLE | GITHUB PROFILE README
+     Theme: Icy Blue • Sky Blue • Deep Navy
+====================================================== -->
 
 <div align="center">
 
-<!-- UNIQUE ANIMATED INTRO -->
+<!-- ANIMATED HEADER -->
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:020B1C,35:0B2D59,70:1268B3,100:58A6FF&text=VEDIKA%20BOMBLE&fontSize=52&fontColor=FFFFFF&fontAlignY=48&desc=Code.%20Create.%20Innovate.&descSize=19&descAlignY=68&stroke=58A6FF&strokeWidth=1&animation=fadeIn" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:BDEBFF,35:83D4FF,70:399FE8,100:123B73&text=VEDIKA%20BOMBLE&fontSize=55&fontColor=071A35&fontAlignY=42&desc=Engineering%20Ideas%20Into%20Reality&descSize=18&descColor=123B73&descAlignY=62&animation=twinkling"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=750&height=55&lines=Turning+Ideas+Into+Working+Solutions+%E2%9C%A8;Exploring+AI+%26+Intelligent+Systems+%F0%9F%A4%96;Building+Web+Applications+%F0%9F%92%BB;Learning+Through+Code+and+Experimentation+%F0%9F%9A%80;Computer+Engineering+Undergraduate" alt="Animated introduction"/>
+<!-- TYPING ANIMATION -->
+
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2500&pause=900&color=399FE8&center=true&vCenter=true&width=750&height=55&lines=Computer+Engineering+Student+%F0%9F%92%BB;AI%2FML+Enthusiast+%F0%9F%A4%96;Full+Stack+Developer+in+Progress+%E2%9C%A8;Turning+Ideas+Into+Real+Projects+%F0%9F%9A%80;Learning+Today.+Building+Tomorrow." alt="Typing animation"/>
+</a>
 
 <br/><br/>
 
-<a href="https://github.com/vedika2007-creator">
-<img src="https://komarev.com/ghpvc/?username=vedika2007-creator&label=VISITORS&color=1677D2&style=flat-square" alt="Profile visitors"/>
-</a>
-&nbsp;
-<a href="https://github.com/vedika2007-creator?tab=followers">
-<img src="https://img.shields.io/github/followers/vedika2007-creator?label=Followers&style=flat-square&color=1677D2" alt="Followers"/>
-</a>
+<img src="https://komarev.com/ghpvc/?username=vedika2007-creator&label=PROFILE+VISITORS&color=399FE8&style=for-the-badge" alt="Profile views"/>
+
+<img src="https://img.shields.io/github/followers/vedika2007-creator?label=FOLLOWERS&style=for-the-badge&color=83D4FF&logo=github" alt="Followers"/>
 
 </div>
 
 ---
 
-## 👩‍💻 A Little About Me
+<!-- ABOUT ME -->
 
-<img align="right" width="200" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Developer coding animation"/>
+## ✦ About Me
 
-Hey there! I'm **Vedika Vinay Bomble**, a Computer Engineering student who enjoys exploring technology, developing applications and turning creative ideas into practical solutions.
+<img align="right" width="200" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" alt="Coding"/>
+
+Hey! I'm **Vedika Vinay Bomble**, a Computer Engineering student passionate about technology, software development and intelligent systems.
 
 - 🎓 B.Tech in Computer Engineering.
 - 💻 Exploring Full-Stack Development.
-- 🤖 Interested in AI, Machine Learning and Computer Vision.
-- 🧩 Learning Data Structures and Algorithms.
-- 🚀 Building projects and exploring hackathon opportunities.
-- 🌱 Always curious about new technologies.
+- 🤖 Interested in AI, ML and Computer Vision.
+- 🧠 Practicing Data Structures and Algorithms.
+- 🚀 Building projects and participating in hackathons.
+- 🌱 Always learning and experimenting with new technologies.
 
 <br clear="right"/>
 
-> *I believe the best way to learn technology is to build something with it.*
+<div align="center">
+
+*Curiosity drives me. Code empowers me. Innovation inspires me.*
+
+</div>
 
 ---
 
-## 🛠️ My Technology Universe
+<!-- TECH STACK -->
+
+## ✦ Technologies & Tools
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=c,java,python,js&theme=dark"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=c,java,python,js&theme=light"/>
 </p>
 
-### Frontend & Backend Development
+### Web Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flask,fastapi&theme=dark"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flask,fastapi&theme=light"/>
 </p>
 
-### Databases & Developer Tools
+### Database & Developer Tools
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,git,github,vscode,postman&theme=dark"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,git,github,vscode,postman&theme=light"/>
 </p>
 
-### AI, Machine Learning & Computer Vision
+### AI / ML & Computer Vision
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow,pytorch&theme=dark"/>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow,pytorch&theme=light"/>
 </p>
 
 ---
 
-## 🚀 Projects I've Been Working On
+<!-- PROJECTS -->
 
-A collection of projects where I've experimented with different technologies and explored real-world problem solving.
+## ✦ Featured Projects
+
+<div align="center">
+
+*Some ideas I've transformed into working projects.*
+
+</div>
 
 <table>
 <tr>
@@ -84,38 +99,39 @@ A collection of projects where I've experimented with different technologies and
 
 ### 🤖 WebsterAI – AI Career Guide
 
-An AI-powered career guidance platform designed to help students navigate career planning and internship preparation.
+An AI-powered career guidance platform designed to help students with career planning and internship preparation.
 
-**Key Features**
+**Features**
 - Internship prediction
 - Resume analysis
 - Career roadmaps
 - Eligibility checking
 - Internship tracking
 
-**Built With:** HTML, CSS, JavaScript, AI tools
+**Tech Stack:** HTML, CSS, JavaScript, AI tools
 
 <a href="https://github.com/vedika2007-creator/WebsterAI-AICareerGuide">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-1677D2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-399FE8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 🌍 AtherGrid – Climate Twin
 
 A climate intelligence project focused on understanding environmental challenges through data-driven insights.
 
-**Key Features**
+**Features**
 - Climate data integration
 - Heat and flood analysis
 - Environmental intelligence
 - Climate visualization
 
-**Built With:** Python, AI/ML, Web Technologies
+**Tech Stack:** Python, AI/ML, Web Technologies
 
 <a href="https://github.com/vedika2007-creator/AtherGrid-Climate-Twin">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-1677D2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-399FE8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -126,36 +142,37 @@ A climate intelligence project focused on understanding environmental challenges
 
 ### 🧠 Micro-Expression Analysis
 
-An AI and computer vision project exploring facial micro-expression recognition and emotion prediction.
+A computer vision project exploring facial micro-expression recognition and emotion prediction.
 
-**Key Features**
+**Features**
 - Facial landmark detection
 - Video frame processing
 - Expression analysis
 - Emotion prediction research
 
-**Built With:** Python, OpenCV, MediaPipe, NumPy
+**Tech Stack:** Python, OpenCV, MediaPipe, NumPy
 
 <a href="https://github.com/vedika2007-creator/Micro-Expression-Analysis-and-Emotion-Prediction">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-1677D2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-399FE8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 ### 🛒 ShopKartPro
 
 An e-commerce website project demonstrating application development and programming concepts.
 
-**Key Features**
+**Features**
 - E-commerce application
+- Shopping platform
 - User-facing interface
-- Shopping platform functionality
 
-**Built With:** Java
+**Tech Stack:** Java
 
 <a href="https://github.com/vedika2007-creator/ShopKartPro">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-1677D2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VIEW_PROJECT-399FE8?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -165,70 +182,106 @@ An e-commerce website project demonstrating application development and programm
 <div align="center">
 
 <a href="https://github.com/vedika2007-creator?tab=repositories">
-<img src="https://img.shields.io/badge/DISCOVER_ALL_MY_PROJECTS-0B5CAD?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-123B73?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-## 📈 My GitHub Activity
+<!-- GITHUB ANALYTICS -->
+
+## ✦ GitHub Analytics
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=vedika2007-creator&show_icons=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&border_color=1F6FEB&include_all_commits=true" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vedika2007-creator&show_icons=true&theme=default&bg_color=EAF7FF&title_color=123B73&icon_color=399FE8&text_color=294C70&border_color=83D4FF&include_all_commits=true" alt="GitHub stats"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedika2007-creator&layout=compact&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=1F6FEB" alt="Most used languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedika2007-creator&layout=compact&theme=default&bg_color=EAF7FF&title_color=123B73&text_color=294C70&border_color=83D4FF" alt="Top languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=vedika2007-creator&theme=tokyonight&background=0D1117&border=1F6FEB&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="GitHub contribution streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=vedika2007-creator&theme=default&background=EAF7FF&border=83D4FF&ring=399FE8&fire=258BEB&currStreakLabel=123B73&sideLabels=123B73&currStreakNum=123B73&sideNums=123B73" alt="GitHub streak"/>
 
 </div>
 
 ---
 
-## 🐍 The Contribution Trail
+<!-- CONTRIBUTION SNAKE -->
+
+## ✦ My Contribution Journey
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/vedika2007-creator/vedika2007-creator/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/vedika2007-creator/vedika2007-creator/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake"/>
 
 </div>
 
 ---
 
-## 🎯 Currently Exploring
+<!-- CURRENT FOCUS -->
 
-- 📚 Strengthening Java and Data Structures & Algorithms.
-- 🧠 Improving logical thinking and problem-solving.
-- 🤖 Exploring AI/ML and Computer Vision.
-- 🌐 Building and improving full-stack applications.
-- 🏆 Participating in hackathons and collaborative projects.
-- 💡 Turning experimental ideas into useful applications.
+## ✦ What I'm Exploring Right Now
+
+<table>
+<tr>
+<td width="50%">
+
+**01 — Problem Solving**
+
+Strengthening Java, DSA and logical thinking.
+
+</td>
+<td width="50%">
+
+**02 — Artificial Intelligence**
+
+Exploring AI/ML and Computer Vision.
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+**03 — Software Development**
+
+Building full-stack applications.
+
+</td>
+<td width="50%">
+
+**04 — Innovation**
+
+Hackathons, teamwork and real-world projects.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🤝 Let's Connect
+<!-- CONNECT -->
+
+## ✦ Let's Connect
 
 <div align="center">
 
 <a href="https://github.com/vedika2007-creator">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-123B73?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<!-- Add LinkedIn and professional email badges here when ready. -->
+<!-- Add LinkedIn and professional email badges when ready -->
 
 <br/><br/>
 
-**Have an interesting idea or project? Let's build something together!**
+**Open to learning, collaborating and building exciting things!**
 
 <br/>
 
-*“The journey from an idea to innovation begins with a single line of code.”* 💙
+*Dream. Design. Develop. Repeat.*
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,50:1268B3,100:020B1C&height=120&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:123B73,40:399FE8,75:83D4FF,100:BDEBFF&section=footer&animation=twinkling"/>
 
 </div>
