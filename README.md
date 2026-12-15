@@ -3,24 +3,20 @@
      VEDIKA BOMBLE | BLUE AURORA DEVELOPER PROFILE
 ====================================================== -->
 
+
 <div align="center">
 
-<!-- CUSTOM ANIMATED AURORA HEADER -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=blur&height=280&color=0:DBF5FF,20:91DFFF,45:4DB8F5,70:258BEB,100:123B73&text=VEDIKA%20BOMBLE&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=CREATIVE%20MIND%20%7C%20ENGINEERING%20THE%20FUTURE&descSize=15&descColor=FFFFFF&descAlignY=63&animation=fadeIn"/>
-
-<!-- ANIMATED TYPING -->
-
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2200&pause=700&color=399FE8&center=true&vCenter=true&width=750&height=60&lines=Hello%2C+I'm+Vedika+%F0%9F%91%8B;Computer+Engineering+Student;Exploring+Artificial+Intelligence;Building+Creative+Digital+Experiences;Turning+Ideas+Into+Technology" alt="Animated typing"/>
-</a>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:071A35,35:1677D2,70:83D4FF,100:DDF5FF&text=VEDIKA%20BOMBLE&fontSize=68&fontColor=FFFFFF&fontAlignY=43&desc=COMPUTER%20ENGINEERING%20%7C%20AI%20%7C%20DEVELOPMENT&descSize=16&descColor=FFFFFF&descAlignY=66&animation=fadeIn"/>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=vedika2007-creator&label=PROFILE+VISITORS&color=399FE8&style=for-the-badge"/>
+<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=22&duration=2500&pause=900&color=258BEB&center=true&vCenter=true&width=750&height=55&lines=HELLO%2C+I'M+VEDIKA+%E2%9C%A8;I+BUILD+THINGS+THAT+MATTER.;AI+%7C+SOFTWARE+%7C+INNOVATION;WELCOME+TO+MY+DIGITAL+SPACE." alt="Animated introduction"/>
 
-<br/><br/>
+<br/>
 
+<img src="https://komarev.com/ghpvc/?username=vedika2007-creator&label=PROFILE+VISITS&color=258BEB&style=for-the-badge"/>
+
+</div>
 
 
 ---
