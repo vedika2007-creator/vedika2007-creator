@@ -6,7 +6,17 @@
 
 <div align="center">
 
->
+<img src="https://raw.githubusercontent.com/vedika2007-creator/vedika2007-creator/main/profile-header.svg" width="100%" alt="Vedika Bomble - Computer Engineering"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Building+Ideas+Into+Technology;Exploring+AI+%26+Machine+Learning;Creating+Meaningful+Digital+Experiences;Always+Learning.+Always+Building." />
+
+</div>
+
+
+
+
 
 <br/>
 
