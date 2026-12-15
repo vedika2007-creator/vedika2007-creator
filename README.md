@@ -21,11 +21,7 @@
 
 <br/><br/>
 
-<!-- ANIMATED ORBIT VISUAL -->
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&size=15&duration=2500&pause=1000&color=258BEB&center=true&vCenter=true&width=600&height=35&lines=JAVA+%E2%80%A2+PYTHON+%E2%80%A2+REACT+%E2%80%A2+AI%2FML;LEARN+%E2%80%A2+BUILD+%E2%80%A2+INNOVATE" />
-
-</div>
 
 ---
 
