@@ -6,11 +6,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:071A35,35:1677D2,70:83D4FF,100:DDF5FF&text=VEDIKA%20BOMBLE&fontSize=68&fontColor=FFFFFF&fontAlignY=43&desc=COMPUTER%20ENGINEERING%20%7C%20AI%20%7C%20DEVELOPMENT&descSize=16&descColor=FFFFFF&descAlignY=66&animation=fadeIn"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=700&size=22&duration=2500&pause=900&color=258BEB&center=true&vCenter=true&width=750&height=55&lines=HELLO%2C+I'M+VEDIKA+%E2%9C%A8;I+BUILD+THINGS+THAT+MATTER.;AI+%7C+SOFTWARE+%7C+INNOVATION;WELCOME+TO+MY+DIGITAL+SPACE." alt="Animated introduction"/>
+>
 
 <br/>
 
