@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="270" viewBox="0 0 1100 270">
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#071225"/><stop offset="1" stop-color="#0B2145"/></linearGradient><linearGradient id="f" x2="1" y2="1"><stop stop-color="#53C8FF"/><stop offset="1" stop-color="#145BFF"/></linearGradient><filter id="g"><feGaussianBlur stdDeviation="3" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="1100" height="270" rx="18" fill="url(#b)" stroke="#1A5EA5"/>
+<g stroke="#2869A8" opacity=".25"><path d="M0 45H1100M0 90H1100M0 135H1100M0 180H1100M0 225H1100"/><path d="M55 0V270M110 0V270M165 0V270M220 0V270M275 0V270M330 0V270M385 0V270M440 0V270M495 0V270M550 0V270M605 0V270M660 0V270M715 0V270M770 0V270M825 0V270M880 0V270M935 0V270M990 0V270M1045 0V270"/></g>
+<g font-family="Segoe UI,Arial" fill="#D9ECFF"><text x="42" y="42" font-size="13" letter-spacing="4" fill="#62C5FF">LIVE SYSTEM MAP</text><text x="42" y="67" font-size="11" fill="#7F9FC5">PROJECT MODULES / BUILD PIPELINE</text></g>
+<g filter="url(#g)" stroke="url(#f)" stroke-width="2" fill="#0B2A53">
+ <g transform="translate(90 102)"><path d="M0 14h40l12 12h100v76H0Z"/><path d="M0 14V2h46l12 12" fill="#123F78"/><path d="M25 50h95M25 65h72" stroke="#7BD7FF" opacity=".65"/></g>
+ <g transform="translate(360 102)"><path d="M0 14h40l12 12h100v76H0Z"/><path d="M0 14V2h46l12 12" fill="#123F78"/><path d="M25 50h95M25 65h72" stroke="#7BD7FF" opacity=".65"/></g>
+ <g transform="translate(630 102)"><path d="M0 14h40l12 12h100v76H0Z"/><path d="M0 14V2h46l12 12" fill="#123F78"/><path d="M25 50h95M25 65h72" stroke="#7BD7FF" opacity=".65"/></g>
+ <g transform="translate(900 102)"><path d="M0 14h40l12 12h100v76H0Z"/><path d="M0 14V2h46l12 12" fill="#123F78"/><path d="M25 50h95M25 65h72" stroke="#7BD7FF" opacity=".65"/></g>
+</g>
+<g stroke="#54BFFF" stroke-width="2" fill="none" stroke-dasharray="5 5"><path d="M242 160H360M512 160H630M782 160H900"/></g>
+<g fill="#B8DFFF" font-family="Segoe UI,Arial" font-size="12" text-anchor="middle"><text x="171" y="220">IDEATION</text><text x="441" y="220">ARCHITECTURE</text><text x="711" y="220">IMPLEMENTATION</text><text x="981" y="220">ITERATION</text></g>
+<g fill="#55C8FF"><circle cx="300" cy="160" r="4"><animate attributeName="opacity" values="1;.15;1" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="570" cy="160" r="4"><animate attributeName="opacity" values=".15;1;.15" dur="1.7s" repeatCount="indefinite"/></circle><circle cx="840" cy="160" r="4"><animate attributeName="opacity" values="1;.15;1" dur="1.7s" repeatCount="indefinite"/></circle></g>
+</svg>
