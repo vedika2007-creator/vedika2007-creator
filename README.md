@@ -1,121 +1,191 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:050B1E,50:102A63,100:087CFF&text=THE%20BLUEPRINTS%20OF%20VEDIKA&fontColor=FFFFFF&fontSize=34&fontAlignY=48&desc=Building%20Ideas%20Into%20Intelligent%20Solutions&descAlignY=68&descSize=14&animation=fadeIn" width="100%" />
+<img src="assets/blueprint-hero.svg" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=168BFF&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;AI%2FML+%7C+Full+Stack+Development;Turning+Curiosity+Into+Code;Learning.+Building.+Innovating." />
+# THE BLUEPRINTS OF VEDIKA
+
+### COMPUTER ENGINEERING · AI/ML · SOFTWARE DEVELOPMENT
+
+*I turn ideas into systems — one blueprint, one experiment, one build at a time.*
+
+[![GitHub](https://img.shields.io/badge/GitHub-vedika2007--creator-0B1020?style=for-the-badge&logo=github)](https://github.com/vedika2007-creator)
+[![Projects](https://img.shields.io/badge/PROJECTS-EXPLORE-126BFF?style=for-the-badge)](https://github.com/vedika2007-creator?tab=repositories)
 
 </div>
 
 ---
 
-## `01` — THE DEVELOPER
+## `01 / THE ENGINEER`
 
-```text
-Name       : Vedika
-Domain     : Computer Engineering
-Interests  : Artificial Intelligence • Software Development
-Mindset    : Learn → Build → Improve → Repeat
-Mission    : Creating technology with purpose.
-```
+Hey! I'm **Vedika**, a Computer Engineering student passionate about building technology that solves real problems.
 
-- Currently exploring **AI/ML, Python, Java and Full-Stack Development**.
-- Building practical projects that solve real-world problems.
-- Interested in intelligent systems, data-driven applications and software engineering.
-- Always curious to learn something new and turn ideas into working products.
+My interests include Artificial Intelligence, Machine Learning, full-stack development, and software engineering.
+
+- Exploring AI/ML and intelligent applications.
+- Building full-stack projects and backend systems.
+- Learning Data Structures and Algorithms.
+- Participating in hackathons and collaborative projects.
+- Interested in research and meaningful engineering challenges.
 
 ---
 
-## `02` — TECH STACK
+## `02 / THE WORKSHOP`
+
+<div align="center">
+<img src="assets/blueprint-workshop.svg" width="100%" />
+</div>
+
+---
+
+## `03 / PROJECT BLUEPRINTS`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ◈ WebsterAI
+
+**AI-Powered Career Guidance**
+
+- Internship prediction
+- Resume analysis
+- Career roadmaps
+- Progress tracking
+
+`HTML` `CSS` `JavaScript` `AI`
+
+[VIEW PROJECT →](https://github.com/vedika2007-creator/WebsterAI-AICareerGuide)
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ AtherGrid
+
+**Climate Intelligence**
+
+A climate digital twin concept focused on heat, floods, and drought using climate datasets.
+
+`Climate Data` `AI/ML` `Geospatial`
+
+[VIEW PROJECT →](https://github.com/vedika2007-creator/AtherGrid-Climate-Twin)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ◈ LabelComply
+
+**Legal Metrology Compliance**
+
+A platform concept for packaged commodity compliance, risk mapping, multilingual verdicts, and authority dashboards.
+
+`React` `Vite` `Tailwind CSS`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ TalentForge
+
+**Student Project & Skill Showcase**
+
+A multi-role platform connecting students, teachers, administrators, and recruiters.
+
+`Python` `FastAPI` `PostgreSQL`
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### ◈ Micro-Expression Analysis
+
+**Computer Vision**
+
+A video-processing project exploring facial landmarks and frame-level analysis.
+
+`Python` `OpenCV` `MediaPipe` `NumPy`
+
+</td>
+<td width="50%" valign="top">
+
+### ◈ TaskFlow + ActionIQ AI
+
+**AI-Powered Task Breakdown**
+
+An AI feature that converts transcripts into actionable tasks using Gemini and GroqCloud.
+
+`Full Stack` `Gemini` `GroqCloud`
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+<img src="assets/project-orbit.svg" width="95%" />
+</div>
+
+---
+
+## `04 / TECHNOLOGY STACK`
 
 <div align="center">
 
 ### LANGUAGES
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css" />
 
-### DEVELOPMENT & DATABASE
-<img src="https://skillicons.dev/icons?i=react,flask,django,fastapi,nodejs,postgres,mysql,firebase" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css&theme=dark" />
 
-### TOOLS & PLATFORMS
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,figma" />
+### FRAMEWORKS & DATABASES
 
-</div>
+<img src="https://skillicons.dev/icons?i=react,flask,django,fastapi,postgres,mysql,firebase&theme=dark" />
 
----
+### TOOLS
 
-## `03` — FEATURED PROJECTS
-
-<div align="center">
-
-<a href="https://github.com/vedika2007-creator/WebsterAI-AICareerGuide">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=vedika2007-creator&repo=WebsterAI-AICareerGuide&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/vedika2007-creator/AtherGrid-Climate-Twin">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=vedika2007-creator&repo=AtherGrid-Climate-Twin&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/vedika2007-creator">
-<img src="https://github-readme-stats.vercel.app/api?username=vedika2007-creator&show_icons=true&theme=tokyonight&hide_border=true&title_color=168BFF&icon_color=168BFF" />
-</a>
-
-</div>
-
-### More things I've been building
-
-| Project | Focus |
-|---|---|
-| **LabelComply** | Legal Metrology compliance platform |
-| **TalentForge** | Student skills and project showcase |
-| **TaskFlow / ActionIQ AI** | AI-powered task extraction and management |
-| **Micro-Expression Analysis** | Facial landmark and expression analysis |
-
-[Explore all my repositories →](https://github.com/vedika2007-creator?tab=repositories)
-
----
-
-## `04` — GITHUB ACTIVITY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vedika2007-creator&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedika2007-creator&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=vedika2007-creator&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" />
 
 </div>
 
 ---
 
-## `05` — CONTRIBUTION GRAPH
+## `05 / GITHUB TELEMETRY`
 
 <div align="center">
 
-<img src="https://github.com/vedika2007-creator/vedika2007-creator/blob/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=vedika2007-creator&show_icons=true&hide_border=true&bg_color=080F20&title_color=55B8FF&icon_color=168BFF&text_color=DCEBFF" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedika2007-creator&layout=compact&hide_border=true&bg_color=080F20&title_color=55B8FF&text_color=DCEBFF" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=vedika2007-creator&hide_border=true&background=080F20&ring=168BFF&fire=55B8FF&currStreakLabel=55B8FF&sideLabels=DCEBFF&dates=8CA6C8" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vedika2007-creator&bg_color=080F20&color=DCEBFF&line=168BFF&point=55B8FF&area=true&hide_border=true" />
 
 </div>
 
 ---
 
-## `06` — CONNECT
+## `06 / CONTRIBUTION SIGNAL`
 
 <div align="center">
 
-<a href="https://github.com/vedika2007-creator">
-<img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0B1020?style=for-the-badge&logo=linkedin&logoColor=168BFF" />
-</a>
+<img width="100%" src="https://raw.githubusercontent.com/vedika2007-creator/vedika2007-creator/output/github-contribution-grid-snake-dark.svg" />
 
 </div>
 
+---
+
 <div align="center">
 
-### `DESIGNED WITH CURIOSITY. BUILT WITH CODE.`
+### IDEAS ARE THE BLUEPRINT. EXECUTION IS THE BUILD.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:087CFF,50:102A63,100:050B1E&height=100&section=footer" width="100%" />
+*Thanks for visiting my engineering space.*
+
+**THINK · DESIGN · BUILD · ITERATE**
 
 </div>
