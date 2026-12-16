@@ -1,227 +1,334 @@
+# PREMIUM ANIMATED GITHUB PROFILE REDESIGN — VEDIKA BOMBLE
 
-<!-- =====================================================
-     VEDIKA BOMBLE | BLUE AURORA DEVELOPER PROFILE
-====================================================== -->
+Act as a premium digital identity designer, SVG motion artist, creative frontend developer, and senior developer-experience engineer.
 
+Upgrade my EXISTING GitHub Profile README repository into a distinctive, highly animated, visually stunning, professional developer portfolio.
 
-<div align="center">
+**GitHub Profile:** https://github.com/vedika2007-creator
 
-<img src="https://raw.githubusercontent.com/vedika2007-creator/vedika2007-creator/main/profile-header.svg" width="100%" alt="Vedika Bomble - Computer Engineering"/>
+Do not create a new repository. Work directly inside my existing profile README repository.
 
-<br/>
+## 1. MY IDENTITY
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Building+Ideas+Into+Technology;Exploring+AI+%26+Machine+Learning;Creating+Meaningful+Digital+Experiences;Always+Learning.+Always+Building." />
+Name: VEDIKA BOMBLE
 
-</div>
+GitHub Username: vedika2007-creator
 
+Positioning:
+Computer Engineering Student | Full-Stack Developer | AI/ML Enthusiast | Creative Technologist
 
+Education:
+B.Tech in Computer Engineering at Pillai College of Engineering.
 
+Verify education details, semester, CGPA and other academic information against my available resume and project files before displaying them. Do not assume or invent academic achievements.
 
+Professional introduction:
+- Computer Engineering student.
+- Interested in AI, machine learning and software development.
+- Building full-stack applications and practical technology projects.
+- Exploring modern web technologies and intelligent applications.
 
-<br/>
+Use authentic, confident language. Do not make my introduction sound like a generic student bio.
 
-<img src="https://komarev.com/ghpvc/?username=vedika2007-creator&label=PROFILE+VISITS&color=258BEB&style=for-the-badge"/>
+## 2. FIRST — INSPECT MY EXISTING REPOSITORY
 
-</div>
+Before changing anything:
 
+1. Inspect the complete existing GitHub profile repository.
+2. Read the current README.md.
+3. Inspect all existing folders, SVGs, images and assets.
+4. Inspect my available resume, if present.
+5. Examine my public project repositories and their actual implementations.
+6. Identify working deployment links and GitHub repository URLs.
+7. Preserve useful information and existing working links.
+8. Identify outdated, duplicated or unnecessary README sections.
 
----
+Do not immediately overwrite my existing README.
 
-<!-- ABOUT -->
+First understand my actual profile and then redesign it.
 
-<h2 align="center">✧ BEHIND THE CODE ✧</h2>
+## 3. ART DIRECTION — PREMIUM LIGHT BLUE IDENTITY
 
-<div align="center">
+My preferred visual identity is an elegant combination of light blue, icy blue and deeper blue shades.
 
-<img align="right" width="180" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+Use this palette:
 
-</div>
+- Midnight Navy: #071526
+- Deep Navy: #0B1F35
+- Dark Blue: #123456
+- Primary Blue: #2563A6
+- Electric Blue: #56A8E8
+- Sky Blue: #8CCDF5
+- Ice Blue: #C6E8FA
+- Pale Blue: #EAF6FD
+- White: #FFFFFF
 
-Hey! I'm **Vedika Vinay Bomble**, a Computer Engineering student fascinated by technology and the endless possibilities of software development.
+The design should feel:
 
-- 🎓 B.Tech Computer Engineering
-- 🤖 Exploring AI and Machine Learning
-- 💻 Learning Full-Stack Development
-- 🧠 Practicing DSA and problem solving
-- 🚀 Building applications and participating in hackathons
-- 🌱 Always experimenting with new ideas
+- Cinematic and premium.
+- Modern and futuristic.
+- Technically sophisticated.
+- Elegant and visually balanced.
+- Creative, animated and memorable.
 
-<br clear="right"/>
+Avoid:
+- Generic GitHub README templates.
+- Excessive emojis.
+- Huge collections of ordinary badges.
+- Repetitive skill cards.
+- Cluttered layouts.
+- Oversized statistics panels.
+- Plain static text sections.
 
----
+The result should look like a professionally designed developer portfolio.
 
-<!-- TECH STACK -->
+## 4. CUSTOM ANIMATED SVG HERO — MOST IMPORTANT
 
-<h2 align="center">✧ MY DIGITAL TOOLKIT ✧</h2>
+Create a custom SVG file:
 
-<div align="center">
+assets/vedika-hero.svg
 
-### Programming
+This must be the visual centerpiece of my GitHub profile.
 
-<img src="https://skillicons.dev/icons?i=c,java,python,js&theme=light"/>
+Requirements:
 
-### Development
+1. Display VEDIKA BOMBLE in extremely prominent typography.
+2. Make my name the first thing visitors notice.
+3. Add an animated professional role line.
+4. Include subtle animated gradient transitions.
+5. Add flowing SVG paths and moving light particles.
+6. Include a sophisticated technical grid.
+7. Add restrained orbital geometry and glowing elements.
+8. Create a luminous animated underline beneath my name.
+9. Use SVG gradients, masks, filters and paths.
+10. Use SMIL animations where supported.
+11. Use unique IDs for all SVG filters and gradients.
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,flask,fastapi&theme=light"/>
+Suggested animation:
+- A soft blue gradient moves across the background.
+- A thin luminous path travels around the composition.
+- Small particles move subtly.
+- The underline draws itself beneath my name.
+- Background geometric elements move slowly.
 
-### Databases & Tools
+Keep animations smooth and lightweight.
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,firebase,git,github,vscode,postman&theme=light"/>
+Provide a polished static fallback when animations are unsupported or disabled.
 
-### Artificial Intelligence
+The hero must remain readable on desktop and mobile.
 
-<img src="https://skillicons.dev/icons?i=opencv,tensorflow,pytorch&theme=light"/>
+Do not make my name small, hidden, clipped or overshadowed by decorative animations.
 
-</div>
+## 5. README SECTIONS
 
----
+Create a carefully designed README with these sections:
 
-<!-- PROJECTS -->
+### A. Animated Hero
+Display the custom SVG hero.
 
-<h2 align="center">✧ THINGS I'VE BUILT ✧</h2>
+### B. About Me
+Write a short, authentic and professional introduction.
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### C. What I'm Building
+Highlight my interests:
+- Full-Stack Development
+- Artificial Intelligence
+- Machine Learning
+- Data Structures and Algorithms
+- Creative Technology
 
-<h3>01. WebsterAI</h3>
+Only describe technologies as skills when supported by my actual projects or resume.
 
-**AI Career Guidance Platform**
+### D. Featured Projects
 
-Helping students explore careers, resumes and internship opportunities.
+Inspect my real repositories and select the strongest projects.
 
-- Internship prediction
-- Resume analysis
-- Career roadmaps
-- Eligibility checking
+Potential projects to investigate:
 
-**Stack:** HTML · CSS · JavaScript · AI
+1. ShopKartPro
+2. WebsterAI Career Guide
+3. AtherGrid Climate Twin
+4. DynamicGraphSSLProjects
+5. Micro-Expression Analysis and Emotion Prediction
+6. TalentForge
+7. CV Track / CiviTrak
+8. TaskFlow / ActionIQ AI
+9. EduTrack
 
-<a href="https://github.com/vedika2007-creator/WebsterAI-AICareerGuide">↗ Explore Project</a>
+These are candidates, NOT automatic claims.
 
-</td>
-<td width="50%" valign="top">
+Inspect the actual repositories before including them.
 
-<h3>02. AtherGrid</h3>
+For every selected project:
+- Use its real name.
+- Write a concise description based on its implementation.
+- Include its working GitHub repository link.
+- Include a verified live demo if available.
+- Mention the actual technology stack.
+- Use custom visual project cards with a consistent blue theme.
 
-**Climate Intelligence Platform**
+Do not invent project functionality or claim that unfinished projects are complete.
 
-Using data-driven insights to explore environmental challenges.
+### E. Skills and Technologies
 
-- Climate data integration
-- Heat and flood analysis
-- Environmental intelligence
-- Climate visualization
+Organize verified skills into attractive categories:
 
-**Stack:** Python · AI/ML · Web Technologies
+- Programming Languages
+- Frontend Development
+- Backend Development
+- Databases
+- AI and Machine Learning
+- Developer Tools
 
-<a href="https://github.com/vedika2007-creator/AtherGrid-Climate-Twin">↗ Explore Project</a>
+Investigate my existing projects and resume before adding technologies.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+Use visually consistent technology icons or compact skill representations.
 
-<h3>03. Micro-Expression Analysis</h3>
+### F. Achievements and Certifications
 
-**Computer Vision Project**
+Inspect my available resume, certificates and supporting evidence.
 
-Exploring facial micro-expression recognition and emotion prediction.
+Potential achievements should only be included when verified.
 
-- Facial landmarks
-- Video processing
-- Expression analysis
-- Emotion prediction research
+Do not invent hackathon positions, awards, certificates, internship experiences or rankings.
 
-**Stack:** Python · OpenCV · MediaPipe · NumPy
+### G. GitHub Contribution Heatmap
 
-<a href="https://github.com/vedika2007-creator/Micro-Expression-Analysis-and-Emotion-Prediction">↗ Explore Project</a>
+Display my genuine GitHub contribution graph.
 
-</td>
-<td width="50%" valign="top">
+Use a reliable GitHub-compatible contribution visualization if available.
 
-<h3>04. ShopKartPro</h3>
+If the service is unavailable, use the actual GitHub contribution graph or omit this section.
 
-**E-Commerce Application**
+Never create fake contribution counts or activity.
 
-A shopping application demonstrating software development concepts.
+### H. GitHub Statistics
 
-- E-commerce interface
-- Shopping functionality
-- Application development
+Include statistics only when supported by a reliable service.
 
-**Stack:** Java
+Potential elements:
+- GitHub contribution statistics.
+- Most-used languages.
+- Repository statistics.
+- Contribution streak.
 
-<a href="https://github.com/vedika2007-creator/ShopKartPro">↗ Explore Project</a>
+Do not fabricate any metrics, rankings or percentages.
 
-</td>
-</tr>
-</table>
+If external services are unreliable, omit them instead of showing broken cards.
 
----
+### I. Connect With Me
 
-<!-- ANALYTICS -->
+Inspect my existing profile and available verified links.
 
-<h2 align="center">✧ THE GITHUB DIMENSION ✧</h2>
+Include only genuine professional links, such as:
+- GitHub
+- LinkedIn
+- LeetCode
+- HackerRank
+- Portfolio
 
-<div align="center">
+Do not invent usernames or profile URLs.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vedika2007-creator&show_icons=true&hide_border=true&bg_color=EAF7FF&title_color=123B73&icon_color=399FE8&text_color=294C70&include_all_commits=true"/>
+NEVER DISPLAY MY PHONE NUMBER OR PRIVATE CONTACT INFORMATION.
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vedika2007-creator&layout=compact&hide_border=true&bg_color=EAF7FF&title_color=123B73&text_color=294C70"/>
+### J. Animated Footer
 
-<br/><br/>
+Create:
 
-<img width="75%" src="https://streak-stats.demolab.com?user=vedika2007-creator&theme=default&background=EAF7FF&border=83D4FF&ring=399FE8&fire=258BEB&currStreakLabel=123B73"/>
+assets/vedika-footer.svg
 
-</div>
+Design a minimal animated footer with:
+- A subtle blue gradient.
+- Fine moving technical lines.
+- Small glowing particles.
+- A clean closing statement.
+- My name in a small but readable signature.
 
----
+Keep it elegant and lightweight.
 
-<!-- SNAKE -->
+## 6. ANIMATION AND DESIGN QUALITY
 
-<h2 align="center">✧ MY CONTRIBUTION UNIVERSE ✧</h2>
+Do not settle for ordinary animated GIFs or simple badge animations.
 
-<div align="center">
+Use original SVG artwork wherever possible.
 
-<img width="100%" src="https://raw.githubusercontent.com/vedika2007-creator/vedika2007-creator/output/github-contribution-grid-snake.svg"/>
+The overall README should feel like a carefully art-directed personal developer website.
 
-</div>
+Prioritize:
+- Strong visual hierarchy.
+- Beautiful typography.
+- Smooth motion.
+- Generous spacing.
+- Consistent colors.
+- Clean project presentation.
+- Responsive layouts.
 
----
+Use custom SVG illustrations rather than relying entirely on external image services.
 
-<!-- CURRENT FOCUS -->
+## 7. TECHNICAL COMPATIBILITY
 
-<h2 align="center">✧ WHAT'S NEXT? ✧</h2>
+GitHub README files support sanitized Markdown, HTML and suitable SVG/image embeds.
 
-<div align="center">
+Remember:
 
-| Focus | Current Journey |
-|:---|:---|
-| 💻 | Java & Data Structures |
-| 🤖 | Artificial Intelligence |
-| 🌐 | Full-Stack Development |
-| 🧠 | Problem Solving |
-| 🚀 | Hackathons & Innovation |
+- GitHub does not execute arbitrary JavaScript in README files.
+- Do not use custom website CSS.
+- Do not use iframes.
+- Do not use JavaScript event handlers.
+- Do not expose API keys or secrets.
+- Prefer relative paths for local assets.
+- Keep all SVG files lightweight.
+- Ensure images have appropriate dimensions.
+- Ensure the README remains understandable when animations are disabled.
+- Avoid relying on external services that may disappear.
 
-</div>
+## 8. QUALITY CONTROL
 
----
+After implementation:
 
-<!-- FOOTER -->
+1. Validate every generated SVG.
+2. Check every image path.
+3. Check every repository URL.
+4. Check every deployment URL.
+5. Verify all personal claims against available evidence.
+6. Check that my name is prominently displayed.
+7. Check that the blue theme is consistent.
+8. Check mobile readability.
+9. Check for broken external image services.
+10. Search the entire project for phone numbers and remove any occurrence from generated public-facing assets.
+11. Check for accidental API keys, tokens or secrets.
+12. Ensure there are no fake GitHub statistics.
+13. Ensure there are no fabricated achievements.
+14. Ensure the existing repository and useful information are preserved.
 
-<div align="center">
+## 9. FINAL DELIVERABLE
 
-<a href="https://github.com/vedika2007-creator">
-<img src="https://img.shields.io/badge/LET'S_CONNECT-123B73?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+Do not stop after providing a plan or code snippets.
 
-<br/><br/>
+Actually implement the redesign in my existing repository.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=399FE8&center=true&vCenter=true&width=550&height=40&lines=Dream+Beyond+Limits.;Create+Without+Fear.;Keep+Building.+Keep+Growing."/>
+Create all required SVG assets and edit the real README.md.
 
-<br/>
+Keep the work local.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:123B73,35:258BEB,70:83D4FF,100:DBF5FF&animation=fadeIn"/>
+DO NOT commit or push automatically.
 
-</div>
+When finished, provide:
+
+- Complete list of modified files.
+- Complete list of newly created assets.
+- Summary of the visual changes.
+- Any information that could not be verified.
+- Any external service dependencies.
+- Instructions to preview the README locally.
+- Step-by-step instructions to publish changes using GitHub Desktop.
+
+**FINAL DESIGN REQUIREMENT:**
+
+When someone opens https://github.com/vedika2007-creator, the first impression should be:
+
+A premium, futuristic, beautifully animated developer identity with VEDIKA BOMBLE displayed prominently in an elegant light-blue visual environment.
+
+Make it distinctive. Make it memorable. Make it look professionally designed, not like another copied GitHub README template.
+
+Inspect first. Verify everything. Then implement the complete redesign.
