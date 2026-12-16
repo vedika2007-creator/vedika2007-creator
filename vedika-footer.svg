@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 160" width="1200" height="160" role="img" aria-labelledby="vf-title vf-desc">
+  <title id="vf-title">Vedika Bomble — Portfolio Footer</title>
+  <desc id="vf-desc">Minimal animated blue gradient footer banner with closing statement and signature.</desc>
+  <defs>
+    <linearGradient id="vf-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071526" />
+      <stop offset="50%" stop-color="#0B1F35">
+        <animate attributeName="stop-color" values="#0B1F35;#123456;#0B1F35" dur="12s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#071526" />
+    </linearGradient>
+
+    <linearGradient id="vf-line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2563A6" stop-opacity="0" />
+      <stop offset="25%" stop-color="#56A8E8" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#C6E8FA" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#56A8E8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#2563A6" stop-opacity="0" />
+    </linearGradient>
+
+    <filter id="vf-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="vfBlur" />
+      <feMerge>
+        <feMergeNode in="vfBlur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <clipPath id="vf-clip">
+      <rect x="2" y="2" width="1196" height="156" rx="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#vf-clip)">
+    <rect width="1200" height="160" fill="url(#vf-bg-grad)" />
+
+    <!-- Subtle Top Luminous Horizon -->
+    <line x1="60" y1="22" x2="1140" y2="22" stroke="url(#vf-line-grad)" stroke-width="1.4" />
+
+    <!-- Fine Moving Technical Wave Lines -->
+    <path d="M 0 118 Q 300 92, 600 118 T 1200 118" fill="none" stroke="#2563A6" stroke-opacity="0.35" stroke-width="1.1">
+      <animate attributeName="d" values="M 0 118 Q 300 92, 600 118 T 1200 118; M 0 112 Q 300 134, 600 112 T 1200 112; M 0 118 Q 300 92, 600 118 T 1200 118" dur="14s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 132 Q 320 148, 640 126 T 1200 132" fill="none" stroke="#56A8E8" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="140 960" stroke-linecap="round">
+      <animate attributeName="stroke-dashoffset" from="0" to="-1100" dur="11s" repeatCount="indefinite" />
+    </path>
+
+    <!-- Small Glowing Particles -->
+    <g filter="url(#vf-glow)">
+      <circle cx="140" cy="54" r="1.8" fill="#8CCDF5" opacity="0.6">
+        <animate attributeName="cy" values="54;44;54" dur="6s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="1055" cy="58" r="2" fill="#C6E8FA" opacity="0.65">
+        <animate attributeName="cy" values="58;46;58" dur="7s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="960" cy="112" r="1.6" fill="#56A8E8" opacity="0.55">
+        <animate attributeName="opacity" values="0.25;0.85;0.25" dur="5s" repeatCount="indefinite" />
+      </circle>
+    </g>
+
+    <!-- Closing Statement -->
+    <text x="600" y="72" text-anchor="middle" fill="#EAF6FD" font-family="'DM Sans', 'Segoe UI', system-ui, -apple-system, sans-serif" font-size="18" font-weight="500" letter-spacing="0.3">
+      Building thoughtful software at the intersection of web engineering and intelligent systems.
+    </text>
+
+    <!-- Readable Signature -->
+    <text x="600" y="106" text-anchor="middle" fill="#8CCDF5" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13" font-weight="600" letter-spacing="2">
+      VEDIKA BOMBLE  ·  @vedika2007-creator
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 130" width="560" height="130" role="img" aria-label="AtherGrid Climate Twin project visual banner">
+  <defs>
+    <linearGradient id="pag-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071526" />
+      <stop offset="55%" stop-color="#0B1F35" />
+      <stop offset="100%" stop-color="#123456" />
+    </linearGradient>
+    <linearGradient id="pag-acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56A8E8" />
+      <stop offset="100%" stop-color="#C6E8FA" />
+    </linearGradient>
+    <clipPath id="pag-clip"><rect width="560" height="130" rx="12" /></clipPath>
+  </defs>
+  <g clip-path="url(#pag-clip)">
+    <rect width="560" height="130" fill="url(#pag-bg)" />
+    <!-- Climate Signal & Orbit Rings -->
+    <g transform="translate(462 65)" fill="none">
+      <circle cx="0" cy="0" r="42" stroke="#2563A6" stroke-opacity="0.55" stroke-dasharray="3 5" />
+      <circle cx="0" cy="0" r="28" stroke="#56A8E8" stroke-opacity="0.65" />
+      <path d="M -38 8 Q -18 -14, 0 4 T 38 -6" stroke="#C6E8FA" stroke-width="1.6" />
+      <circle cx="0" cy="4" r="3" fill="#EAF6FD">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="3s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <text x="26" y="42" fill="#8CCDF5" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.6">06 · EARLY PROTOTYPE</text>
+    <text x="26" y="76" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="25" font-weight="800">AtherGrid Climate Twin</text>
+    <rect x="26" y="90" width="110" height="2.5" rx="1.25" fill="url(#pag-acc)" />
+  </g>
+</svg>

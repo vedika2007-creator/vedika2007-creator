@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 130" width="560" height="130" role="img" aria-label="Micro-Expression Analysis and Emotion Prediction project visual banner">
+  <defs>
+    <linearGradient id="pme-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071526" />
+      <stop offset="55%" stop-color="#0B1F35" />
+      <stop offset="100%" stop-color="#123456" />
+    </linearGradient>
+    <linearGradient id="pme-acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56A8E8" />
+      <stop offset="100%" stop-color="#C6E8FA" />
+    </linearGradient>
+    <clipPath id="pme-clip"><rect width="560" height="130" rx="12" /></clipPath>
+  </defs>
+  <g clip-path="url(#pme-clip)">
+    <rect width="560" height="130" fill="url(#pme-bg)" />
+    <!-- Facial Landmark Mesh Geometry -->
+    <g transform="translate(420 18)" stroke="#56A8E8" stroke-width="1.2" fill="none">
+      <polygon points="44,8 78,24 84,58 62,84 26,84 4,58 10,24" stroke-opacity="0.55" />
+      <polyline points="22,38 36,35 44,44 52,35 66,38" stroke="#8CCDF5" stroke-opacity="0.85" />
+      <polyline points="30,66 44,70 58,66" stroke="#C6E8FA" stroke-opacity="0.85" />
+      <line x1="44" y1="8" x2="44" y2="84" stroke-opacity="0.25" stroke-dasharray="3 3" />
+      <circle cx="22" cy="38" r="2.2" fill="#C6E8FA" />
+      <circle cx="66" cy="38" r="2.2" fill="#C6E8FA" />
+      <circle cx="44" cy="52" r="2.2" fill="#56A8E8">
+        <animate attributeName="opacity" values="0.4;1;0.4" dur="3.4s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <text x="26" y="42" fill="#8CCDF5" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.6">05 · AI RESEARCH (IN PROGRESS)</text>
+    <text x="26" y="76" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="24" font-weight="800">Micro-Expression AI</text>
+    <rect x="26" y="90" width="110" height="2.5" rx="1.25" fill="url(#pme-acc)" />
+  </g>
+</svg>

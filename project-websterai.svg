@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 130" width="560" height="130" role="img" aria-label="WebsterAI Career Guide project visual banner">
+  <defs>
+    <linearGradient id="pwb-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071526" />
+      <stop offset="55%" stop-color="#0B1F35" />
+      <stop offset="100%" stop-color="#123456" />
+    </linearGradient>
+    <linearGradient id="pwb-acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#56A8E8" />
+      <stop offset="100%" stop-color="#C6E8FA" />
+    </linearGradient>
+    <clipPath id="pwb-clip"><rect width="560" height="130" rx="12" /></clipPath>
+  </defs>
+  <g clip-path="url(#pwb-clip)">
+    <rect width="560" height="130" fill="url(#pwb-bg)" />
+    <!-- Roadmap Trajectory Graphic -->
+    <g transform="translate(384 22)" fill="none">
+      <path d="M 10 74 C 42 74, 48 44, 78 44 C 108 44, 110 18, 140 18" stroke="#56A8E8" stroke-width="2" stroke-dasharray="4 4" />
+      <circle cx="10" cy="74" r="6" fill="#0B1F35" stroke="#8CCDF5" stroke-width="2" />
+      <circle cx="78" cy="44" r="6" fill="#0B1F35" stroke="#56A8E8" stroke-width="2" />
+      <circle cx="140" cy="18" r="8" fill="#123456" stroke="#C6E8FA" stroke-width="2" />
+      <circle cx="140" cy="18" r="3" fill="#EAF6FD">
+        <animate attributeName="r" values="2.5;4;2.5" dur="3.2s" repeatCount="indefinite" />
+      </circle>
+    </g>
+    <text x="26" y="42" fill="#8CCDF5" font-family="'JetBrains Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.6">03 · CAREER GUIDANCE MVP</text>
+    <text x="26" y="76" fill="#FFFFFF" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="25" font-weight="800">WebsterAI Career Guide</text>
+    <rect x="26" y="90" width="110" height="2.5" rx="1.25" fill="url(#pwb-acc)" />
+  </g>
+</svg>
